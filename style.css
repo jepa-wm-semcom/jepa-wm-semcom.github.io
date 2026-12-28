@@ -16,7 +16,6 @@ a:hover{text-decoration:underline}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:7px 18px;border-radius:999px;background:#363636;color:#fff;font-size:15px;line-height:1.5}
 .btn:hover{background:#1f1f1f;text-decoration:none}
 .btn svg{width:17px;height:17px}
-.btn.off{background:#4a4a4a;opacity:.55;cursor:default}
 .caption{max-width:1000px;margin:10px auto 0;padding:0 24px;text-align:center;font-size:14px;color:var(--text3)}
 
 #demo{max-width:1680px;margin:0 auto;padding:0 18px}
